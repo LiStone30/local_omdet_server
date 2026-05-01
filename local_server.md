@@ -20,7 +20,7 @@ curl http://localhost:8000/docs
 
 
 ## 进入容器
-podman exec -it omdet-api /bin/bash
+podman exec -it omdet-final /bin/bash
 
 ## 在容器内执行
 ## 测试包含足球运动员的图像，物体明显
